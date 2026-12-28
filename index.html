@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf6ed">
+    <meta
+      name="description"
+      content="A little envelope, and a New Year letter made just for someone special."
+    >
+    <title>Happy New Year 2027!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="celebration">
+      <div class="ambient-glow" aria-hidden="true"></div>
+      <div class="sparkle-field" aria-hidden="true"></div>
+
+      <header class="page-heading">
+        <p class="eyebrow"><span></span> ข้อความเล็กน้อยสำหรับผู้ที่จับของขวัญได้ครับ <span></span></p>
+        <h1>Happy New Year <span>2027</span></h1>
+        <p class="subtitle">A new year, Wish you all the best , and something special is coming this year.</p>
+      </header>
+
+      <section class="letter-scene" aria-label="A New Year letter in a red envelope">
+        <div class="envelope-stage" id="envelopeStage">
+          <article class="letter-paper" id="letterPaper" aria-label="Your New Year letter" aria-hidden="true">
+            <div class="paper-content">
+              <p class="letter-kicker">A NOTE FOR THE NEW YEAR</p>
+              <h2 id="letterTitle"></h2>
+              <div class="gold-rule" aria-hidden="true"><span>✦</span></div>
+              <p class="letter-greeting" id="letterGreeting"></p>
+              <div class="letter-message" id="letterMessage"></div>
+              <p class="letter-closing" id="letterClosing"></p>
+              <p class="letter-signature" id="letterSignature"></p>
+              <span class="paper-star" aria-hidden="true">✳</span>
+            </div>
+          </article>
+
+          <div class="envelope" aria-hidden="true">
+            <div class="envelope-back"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front">
+              <div class="envelope-lines"></div>
+              <span class="envelope-to">To Someone Special</span>
+              <span class="envelope-year">✦ &nbsp; 2027 &nbsp; ✦</span>
+            </div>
+            <div class="wax-seal"><span>H</span><i>✦</i></div>
+          </div>
+        </div>
+
+        <button class="open-button" id="toggleLetter" type="button" aria-expanded="false" aria-controls="letterPaper">
+          <span class="button-label">OPEN LETTER</span>
+          <span class="button-icon" aria-hidden="true">↗</span>
+        </button>
+        <p class="button-hint" id="buttonHint">A little surprise is waiting inside</p>
+      </section>
+
+      <footer class="page-footer">
+        <span>MADE BY SARITPON</span>
+        <span class="footer-heart" aria-hidden="true">♥</span>
+        <span>FOR THE YEAR AHEAD</span>
+      </footer>
+    </main>
+  </body>
+</html>
